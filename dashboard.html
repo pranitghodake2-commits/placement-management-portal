@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Student Dashboard</h1>
+
+    <hr>
+
+    <h2>Student Profile</h2>
+
+    <p><b>Name:</b> Pranit Ghodake</p>
+    <p><b>Branch:</b> AIDS</p>
+    <p><b>Percentage:</b> 79%</p>
+    <p><b>Email:</b> pranitghodake2@gmail.com</p>
+
+    <div id="profileBox" style="display:none; border:1px solid black; padding:20px; width:400px; margin:auto;">
+
+        <h2>Student Profile Details</h2>
+
+        <p><b>Name:</b> Pranit Ghodake</p>
+        <p><b>Email:</b> pranitghodake2@gmail.com</p>
+        <p><b>Branch:</b> AIDS</p>
+        <p><b>Percentage:</b> 79%</p>
+        <p><b>College:</b> KBIET</p>
+
+    </div>
+
+    <h2>Available Jobs</h2>
+
+    <table border="1" width="80%" align="center">
+
+        <tr>
+            <th>Company Name</th>
+            <th>Job Role</th>
+            <th>Package</th>
+            <th>Apply</th>
+        </tr>
+
+        <tr>
+            <td>TCS</td>
+            <td>Software Engineer</td>
+            <td>4 LPA</td>
+            <td>
+                <button onclick="applyJob('TCS')">Apply</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Infosys</td>
+            <td>System Engineer</td>
+            <td>3.6 LPA</td>
+            <td>
+                <button onclick="applyJob('Infosys')">Apply</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Wipro</td>
+            <td>Java Developer</td>
+            <td>4.5 LPA</td>
+            <td>
+                <button onclick="applyJob('Wipro')">Apply</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Capgemini</td>
+            <td>Associate Engineer</td>
+            <td>4.25 LPA</td>
+            <td>
+                <button onclick="applyJob('Capgemini')">Apply</button>
+            </td>
+        </tr>
+
+    </table>
+
+    <br><br>
+
+    <button>Upload Resume</button>
+
+    <button onclick="viewProfile()">View Profile</button>
+
+    <button onclick="logoutUser()">Logout</button>
+
+    <br><br>
+
+    <a href="index.html">Back To Home</a>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
